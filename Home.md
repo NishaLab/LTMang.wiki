@@ -15,6 +15,7 @@ Client đọc object gửi về và hiển thị ra màn hình
 Client chọn 1 đáp án -> Gửi đến server 1 kí tự trong số A B C D
 
 Server xử lí các case: (lưu đáp án)
+https://user-images.githubusercontent.com/57358091/97099203-0135dc80-16b9-11eb-9ba9-f5f7437fb96c.jpg
 
 Sau khi chơi xong Server thực hiện xử lí đáp án và trả về 1 Object kết quả ( Sẽ có cách xử lý để phân biệt object gửi về là 1 câu hỏi hay kết quả)
 
