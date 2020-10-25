@@ -19,3 +19,4 @@ Server xử lí các case: (lưu đáp án)
 Sau khi chơi xong Server thực hiện xử lí đáp án và trả về 1 Object kết quả ( Sẽ có cách xử lý để phân biệt object gửi về là 1 câu hỏi hay kết quả)
 
 Kết thúc
+![](file:///E:/Study/PTIT_Year_4_Course_1/PTTK/Player.jpg)
